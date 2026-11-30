@@ -177,19 +177,19 @@ export const certifications: Certification[] = [
     title: "Product Design",
     issuer: "Uxcel",
     platform: "Uxcel",
-    link: "https://app.uxcel.com/certificates/ENYFECRH0Z7F",
+    link: "https://drive.google.com/file/d/1q7g71a1aeJhiRk3UYda1CReNwIQy89D8/view?usp=sharing",
   },
   {
     title: "Foundations of Digital Marketing and E-commerce",
     issuer: "Google",
     platform: "Coursera",
-    link: "https://www.coursera.org/organizations/uncommon/my-learning?myLearningTab=CERTIFICATES",
+    link: "https://drive.google.com/file/d/19CtXOHZXbGOcry-UugIEKwKo8pCUL80C/view?usp=sharing",
   },
   {
     title: "Introduction to Software Engineering",
     issuer: "IBM",
     platform: "Coursera",
-    link: "https://www.coursera.org/organizations/uncommon/my-learning?myLearningTab=CERTIFICATES",
+    link: "https://drive.google.com/file/d/1FTpLIKpU7HODWX_3lFP8Dfd1dCPt8eev/view?usp=sharing",
   },
 ];
 

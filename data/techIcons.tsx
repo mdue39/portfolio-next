@@ -26,7 +26,6 @@ export type TechIcon = ComponentType<{
   className?: string;
 }>;
 
-// react-icons has no Canva logo, so this is a simple Canva-style badge
 function CanvaIcon({ size = 40, className }: { size?: number; className?: string }) {
   return (
     <svg
@@ -59,7 +58,6 @@ function CanvaIcon({ size = 40, className }: { size?: number; className?: string
   );
 }
 
-// Skill name (must match the names in data/portfolio.ts) -> logo + brand colour
 export const techIcons: Record<string, { icon: TechIcon; color: string }> = {
   HTML: { icon: FaHtml5, color: "#E34F26" },
   CSS: { icon: FaCss3Alt, color: "#1572B6" },
